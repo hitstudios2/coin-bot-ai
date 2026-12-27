@@ -1,156 +1,161 @@
 {
-    "btc_regime": "D\u00dc\u015e\u00dc\u015e (YATAY)",
+    "btc_regime": "G\u00dc\u00c7L\u00dc Y\u00dcKSEL\u0130\u015e",
     "scores": [
         {
             "symbol": "MEMEUSDT",
-            "correlation": 0.3064351532137769,
-            "score": 0.43871296935724463
-        },
-        {
-            "symbol": "CKBUSDT",
-            "correlation": -0.41355590421372895,
-            "score": 0.39156912482520073
-        },
-        {
-            "symbol": "XECUSDT",
-            "correlation": 0.4479452923793173,
-            "score": 0.33492149956989975
-        },
-        {
-            "symbol": "LINEAUSDT",
-            "correlation": 0.31604786548237496,
-            "score": 0.30611349306881064
-        },
-        {
-            "symbol": "NOTUSDT",
-            "correlation": 0.4783131240392836,
-            "score": 0.29818351177863445
-        },
-        {
-            "symbol": "BONKUSDT",
-            "correlation": 0.01911540136117998,
-            "score": 0.296176919727764
-        },
-        {
-            "symbol": "MONUSDT",
-            "correlation": 0.4840293622028361,
-            "score": 0.28028347359227956
-        },
-        {
-            "symbol": "SOPHUSDT",
-            "correlation": 0.3908169966738838,
-            "score": 0.26122014292674456
-        },
-        {
-            "symbol": "FOGOUSDT",
-            "correlation": 0.6529621921098236,
-            "score": 0.2574344933421888
-        },
-        {
-            "symbol": "WINUSDT",
-            "correlation": 0.56623468599436,
-            "score": 0.25691496477136877
-        },
-        {
-            "symbol": "TOWNSUSDT",
-            "correlation": 0.7019791019495982,
-            "score": 0.2553290022482995
-        },
-        {
-            "symbol": "DYMUSDT",
-            "correlation": 0.6218460321962433,
-            "score": 0.2545386201349752
+            "correlation": 0.30663379454237244,
+            "score": 0.40132675890847447
         },
         {
             "symbol": "ZILUSDT",
-            "correlation": 0.7100572634382447,
-            "score": 0.2522750918103486
+            "correlation": 0.7001409566054655,
+            "score": 0.37438953505584116
         },
         {
-            "symbol": "SHIBUSDT",
-            "correlation": 0.558259397527709,
-            "score": 0.2508657569551972
-        },
-        {
-            "symbol": "XVGUSDT",
-            "correlation": 0.6317290286513518,
-            "score": 0.2468008138579933
-        },
-        {
-            "symbol": "BOMEUSDT",
-            "correlation": 0.6437089018908897,
-            "score": 0.2439693174257612
+            "symbol": "TOWNSUSDT",
+            "correlation": 0.7031199799808479,
+            "score": 0.37438679636067945
         },
         {
             "symbol": "SAHARAUSDT",
-            "correlation": 0.7026281785012248,
-            "score": 0.24222985800616118
+            "correlation": 0.6734161347855498,
+            "score": 0.3584547278522051
         },
         {
-            "symbol": "FLOKIUSDT",
-            "correlation": 0.6592495551502444,
-            "score": 0.22921520910260546
+            "symbol": "FOGOUSDT",
+            "correlation": 0.6492535194480423,
+            "score": 0.3567860383988029
         },
         {
-            "symbol": "GUNUSDT",
-            "correlation": 0.708952955825693,
-            "score": 0.2283256935565111
+            "symbol": "XECUSDT",
+            "correlation": 0.4494921342648688,
+            "score": 0.35282698348656805
         },
         {
             "symbol": "RVNUSDT",
-            "correlation": 0.7227431125777258,
-            "score": 0.22498852636172512
+            "correlation": 0.7234308666967849,
+            "score": 0.3518480730231826
+        },
+        {
+            "symbol": "GUNUSDT",
+            "correlation": 0.703218761763631,
+            "score": 0.3486693772786634
+        },
+        {
+            "symbol": "STRAXUSDT",
+            "correlation": 0.6965012219747193,
+            "score": 0.3463457712756515
         },
         {
             "symbol": "HMSTRUSDT",
-            "correlation": 0.7219803521865072,
-            "score": 0.21591786894530368
+            "correlation": 0.7243452093253359,
+            "score": 0.3424251019219823
         },
         {
-            "symbol": "FUSDT",
-            "correlation": 0.683800807271577,
-            "score": 0.21421518570842352
+            "symbol": "DYMUSDT",
+            "correlation": 0.6373787116930695,
+            "score": 0.3419232121664207
         },
         {
-            "symbol": "VTHOUSDT",
-            "correlation": 0.708841874920789,
-            "score": 0.21320328378409356
+            "symbol": "BOMEUSDT",
+            "correlation": 0.644554369943487,
+            "score": 0.3392605625011765
         },
         {
             "symbol": "TUSDT",
-            "correlation": 0.7160361028241401,
-            "score": 0.20932001815112425
+            "correlation": 0.7390593482511221,
+            "score": 0.3359846781912051
         },
         {
-            "symbol": "TURBOUSDT",
-            "correlation": 0.7472532162315532,
-            "score": 0.2051760681451682
-        },
-        {
-            "symbol": "SPELLUSDT",
-            "correlation": 0.7154960165154749,
-            "score": 0.20162884731684502
-        },
-        {
-            "symbol": "AMPUSDT",
-            "correlation": 0.6718251668290561,
-            "score": 0.20008002909454564
-        },
-        {
-            "symbol": "HOTUSDT",
-            "correlation": 0.7422517467560888,
-            "score": 0.19524210503481357
-        },
-        {
-            "symbol": "DOGEUSDT",
-            "correlation": 0.8569201926645771,
-            "score": 0.18479164879768364
+            "symbol": "RSRUSDT",
+            "correlation": 0.7805193036114226,
+            "score": 0.33394839113397257
         },
         {
             "symbol": "LUNCUSDT",
-            "correlation": 0.7834262142632346,
-            "score": 0.1835226208751952
+            "correlation": 0.7817726425587799,
+            "score": 0.3336595542447425
+        },
+        {
+            "symbol": "VTHOUSDT",
+            "correlation": 0.7006397441067215,
+            "score": 0.33349202370480907
+        },
+        {
+            "symbol": "FLOKIUSDT",
+            "correlation": 0.6599210714365268,
+            "score": 0.3305906619479627
+        },
+        {
+            "symbol": "HOTUSDT",
+            "correlation": 0.7361614748376811,
+            "score": 0.32869557509498276
+        },
+        {
+            "symbol": "MBLUSDT",
+            "correlation": 0.8154553660004462,
+            "score": 0.3280547812296556
+        },
+        {
+            "symbol": "NOTUSDT",
+            "correlation": 0.4791771152079928,
+            "score": 0.3275859356459217
+        },
+        {
+            "symbol": "FUSDT",
+            "correlation": 0.6881071862732768,
+            "score": 0.3255472079415605
+        },
+        {
+            "symbol": "SPELLUSDT",
+            "correlation": 0.7155990038342149,
+            "score": 0.3250467035877348
+        },
+        {
+            "symbol": "WINUSDT",
+            "correlation": 0.5659970913049363,
+            "score": 0.3209805786136614
+        },
+        {
+            "symbol": "MONUSDT",
+            "correlation": 0.48482876463324426,
+            "score": 0.3120250437833611
+        },
+        {
+            "symbol": "SHIBUSDT",
+            "correlation": 0.5609091290727464,
+            "score": 0.3117287442895875
+        },
+        {
+            "symbol": "MANTRAUSDT",
+            "correlation": 0.43004143619483987,
+            "score": 0.31126301499940995
+        },
+        {
+            "symbol": "SCUSDT",
+            "correlation": 0.5623231658775487,
+            "score": 0.2900261138197826
+        },
+        {
+            "symbol": "LINEAUSDT",
+            "correlation": 0.31553127227853633,
+            "score": 0.2700514833534924
+        },
+        {
+            "symbol": "BIGTIMEUSDT",
+            "correlation": -0.021360201992798443,
+            "score": 0.23500087091181138
+        },
+        {
+            "symbol": "CKBUSDT",
+            "correlation": -0.41258079174306805,
+            "score": 0.23141979779542843
+        },
+        {
+            "symbol": "BONKUSDT",
+            "correlation": 0.027451097853932047,
+            "score": 0.1454902195707864
         }
     ],
-    "updated_at": "2026-12-26T23:31:20.186147+00:00"
+    "updated_at": "2026-12-27T04:47:32.481643+00:00"
 }
